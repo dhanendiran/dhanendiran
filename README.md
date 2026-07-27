@@ -1,12 +1,10 @@
-<div align="center">
-
-<!-- Animated Dynamic Capsule Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:030712,35:0f172a,70:1e1b4b,100:4338ca&height=230&section=header&text=DHANENDIRAN%20M&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Software%20Engineer%20%7C%20MERN%20%26%20Python%20%7C%20Real-Time%20%26%20AI%20Systems&descSize=16&descAlignY=62" width="100%" />
+# ⚡ DHANENDIRAN M
+### **Full Stack Software Engineer | MERN Stack & Python**
+*Building High-Concurrency Real-Time Sync Engines & AI Developer Tools*
 
 <br/>
 
-<!-- Quick Navigation Pill Badges -->
-<p align="center">
+<p align="left">
   <a href="https://dhanendiran-portfolio.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/🌐_Live_Portfolio-dhanendiran--portfolio.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
@@ -17,8 +15,6 @@
     <img src="https://img.shields.io/badge/Email-dhanendiranm21%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
-
-</div>
 
 ---
 
