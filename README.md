@@ -39,11 +39,16 @@ Adambakkam, Chennai, India • [dhanendiranm21@gmail.com](mailto:dhanendiranm21@
 
 ---
 
-### 📊 GitHub Profile Stats
+### 📊 GitHub Activity & Metrics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dhanendiran&show_icons=true&theme=dark&hide_border=true&count_private=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhanendiran&layout=compact&theme=dark&hide_border=true" height="165" />
+  <img src="https://img.shields.io/github/followers/dhanendiran?label=Followers&style=for-the-badge&logo=github&color=181717" />
+  <img src="https://img.shields.io/github/stars/dhanendiran/debugAssistant?label=debugAssistant%20Stars&style=for-the-badge&logo=github&color=181717" />
+  <img src="https://img.shields.io/github/stars/dhanendiran/collaborative-doc-editor?label=CollabEditor%20Stars&style=for-the-badge&logo=github&color=181717" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/00e676/dhanendiran" alt="Dhanendiran's GitHub Contribution Graph" width="100%" />
 </p>
 
 ---
